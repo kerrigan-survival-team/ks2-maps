@@ -9,19 +9,19 @@
     <region id="2">
         <name value="Ramp2"/>
         <shape type="rect">
-            <quad value="5.0322,212.0363,9.0322,216.0363"/>
+            <quad value="7.055,214.0522,11.055,218.0522"/>
         </shape>
     </region>
     <region id="3">
         <name value="Ramp3"/>
         <shape type="rect">
-            <quad value="34.0012,205.0002,38.0012,209.0002"/>
+            <quad value="36.0053,205.1245,40.0053,209.1245"/>
         </shape>
     </region>
     <region id="4">
         <name value="Ramp4"/>
         <shape type="rect">
-            <quad value="47.0002,214.0014,51.0002,218.0014"/>
+            <quad value="49.0151,214.0063,53.0151,218.0063"/>
         </shape>
     </region>
     <region id="5">
@@ -117,7 +117,7 @@
     <region id="20">
         <name value="Ramp20"/>
         <shape type="rect">
-            <quad value="37.0012,64.0012,41.0012,68.0012"/>
+            <quad value="55.9895,6.947,59.9895,10.947"/>
         </shape>
     </region>
     <region id="21">
@@ -129,19 +129,19 @@
     <region id="22">
         <name value="Ramp22"/>
         <shape type="rect">
-            <quad value="17.0014,40.0004,21.0014,44.0004"/>
+            <quad value="18.981,40.044,22.981,44.044"/>
         </shape>
     </region>
     <region id="23">
         <name value="Ramp23"/>
         <shape type="rect">
-            <quad value="55.001,26.0002,59.001,30.0002"/>
+            <quad value="60.9755,31.8566,64.9755,35.8566"/>
         </shape>
     </region>
     <region id="24">
         <name value="Ramp24"/>
         <shape type="rect">
-            <quad value="61.0002,10.0002,65.0002,14.0002"/>
+            <quad value="19.0327,60.0278,23.0327,64.0278"/>
         </shape>
     </region>
     <region id="25">
@@ -501,37 +501,37 @@
     <region id="87">
         <name value="Ramp87"/>
         <shape type="rect">
-            <quad value="47.001,180.001,51.001,184.001"/>
+            <quad value="49.0158,180.0058,53.0158,184.0058"/>
         </shape>
     </region>
     <region id="88">
         <name value="Ramp88"/>
         <shape type="rect">
-            <quad value="47.001,186.0007,51.001,190.0007"/>
+            <quad value="49.0158,186.0056,53.0158,190.0056"/>
         </shape>
     </region>
     <region id="89">
         <name value="Ramp89"/>
         <shape type="rect">
-            <quad value="47.0007,194.0017,51.0007,198.0017"/>
+            <quad value="49.0156,194.0065,53.0156,198.0065"/>
         </shape>
     </region>
     <region id="90">
         <name value="Ramp90"/>
         <shape type="rect">
-            <quad value="47.0002,200.0017,51.0002,204.0017"/>
+            <quad value="49.0151,200.0065,53.0151,204.0065"/>
         </shape>
     </region>
     <region id="91">
         <name value="Ramp91"/>
         <shape type="rect">
-            <quad value="47.001,208.0007,51.001,212.0007"/>
+            <quad value="49.0158,208.0056,53.0158,212.0056"/>
         </shape>
     </region>
     <region id="92">
         <name value="Ramp92"/>
         <shape type="rect">
-            <quad value="60.0007,215.0007,64.0007,219.0007"/>
+            <quad value="62.0361,215.2531,66.0361,219.2531"/>
         </shape>
     </region>
     <region id="93">
@@ -687,13 +687,13 @@
     <region id="118">
         <name value="Ramp118"/>
         <shape type="rect">
-            <quad value="131.0004,86.0007,135.0004,90.0007"/>
+            <quad value="140.0195,82.8937,144.0195,86.8937"/>
         </shape>
     </region>
     <region id="119">
         <name value="Ramp119"/>
         <shape type="rect">
-            <quad value="121.0002,86.001,125.0002,90.001"/>
+            <quad value="111.9782,83.0078,115.9782,87.0078"/>
         </shape>
     </region>
     <region id="120">
@@ -819,7 +819,79 @@
     <region id="47">
         <name value="Ramp47"/>
         <shape type="rect">
-            <quad value="5.9853,32.9704,9.9853,36.9704"/>
+            <quad value="8.0253,15.1345,12.0253,19.1345"/>
+        </shape>
+    </region>
+    <region id="48">
+        <name value="Ramp134"/>
+        <shape type="rect">
+            <quad value="42.98,244.0102,46.98,248.0102"/>
+        </shape>
+    </region>
+    <region id="134">
+        <name value="Ramp140"/>
+        <shape type="rect">
+            <quad value="48.0073,231.097,52.0073,235.097"/>
+        </shape>
+    </region>
+    <region id="140">
+        <name value="Ramp141"/>
+        <shape type="rect">
+            <quad value="33.966,237.139,37.966,241.139"/>
+        </shape>
+    </region>
+    <region id="144">
+        <name value="Ramp144"/>
+        <shape type="rect">
+            <quad value="30.004,24.8718,34.004,28.8718"/>
+        </shape>
+    </region>
+    <region id="145">
+        <name value="Ramp145"/>
+        <shape type="rect">
+            <quad value="38.1264,24.914,42.1264,28.914"/>
+        </shape>
+    </region>
+    <region id="146">
+        <name value="Ramp146"/>
+        <shape type="rect">
+            <quad value="46.0644,5.0427,50.0644,9.0427"/>
+        </shape>
+    </region>
+    <region id="147">
+        <name value="Ramp147"/>
+        <shape type="rect">
+            <quad value="22.045,4.9042,26.045,8.9042"/>
+        </shape>
+    </region>
+    <region id="142">
+        <name value="Ramp142"/>
+        <shape type="rect">
+            <quad value="18.0285,17.1174,22.0285,21.1174"/>
+        </shape>
+    </region>
+    <region id="143">
+        <name value="Ramp143"/>
+        <shape type="rect">
+            <quad value="36.97,63.7404,40.97,67.7404"/>
+        </shape>
+    </region>
+    <region id="141">
+        <name value="Ramp48"/>
+        <shape type="rect">
+            <quad value="57.1074,31.89,61.1074,35.89"/>
+        </shape>
+    </region>
+    <region id="148">
+        <name value="Ramp148"/>
+        <shape type="rect">
+            <quad value="31.0478,9.9672,35.0478,13.9672"/>
+        </shape>
+    </region>
+    <region id="149">
+        <name value="Ramp149"/>
+        <shape type="rect">
+            <quad value="33.967,13.95,37.967,17.95"/>
         </shape>
     </region>
 </Regions>
